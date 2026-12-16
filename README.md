@@ -17,3 +17,7 @@ Open http://127.0.0.1:5050. If port 5050 is occupied use 5051 instead. First sep
 This project is licensed under the MIT License (see [LICENSE](LICENSE)).
 
 It builds on [FastAPI](https://github.com/tiangolo/fastapi) (MIT), [Uvicorn](https://github.com/encode/uvicorn) (BSD-3-Clause), [Demucs](https://github.com/facebookresearch/demucs) (MIT) and [PyTorch](https://github.com/pytorch/pytorch) (BSD-3-Clause). It also shells out to a separately installed [FFmpeg](https://ffmpeg.org) binary (not bundled) for audio conversion.
+
+## Author
+
+Written by GPT-6.2
