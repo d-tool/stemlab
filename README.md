@@ -1,4 +1,7 @@
 # STEMLAB 0.1
+Unmix your music.
+Turn an MP3 into its individual layers. StemLab separates a track into stems such as vocals, drums, bass, piano and guitar—giving you the freedom to remix, practice or explore your music in a whole new way.
+
 Local prototype for Ubuntu, recommended Python 3.11. Install FFmpeg and Python venv support using your distribution package manager. In the project folder:
 
 ```bash
